@@ -318,7 +318,8 @@ h1 {
   list-style: none;
   display: flex;
   flex-direction: column;
-  gap: 0.45rem;  overflow: hidden;
+  gap: 0.45rem;
+  overflow: hidden;
   transition: max-height 300ms ease, opacity 250ms ease;
   max-height: 600px;
   opacity: 1;
@@ -353,7 +354,8 @@ h1 {
 }
 
 .unfold-btn[aria-expanded="true"] {
-  color: var(--ink-muted);}
+  color: var(--ink-muted);
+}
 
 .task-list li {
   position: relative;
